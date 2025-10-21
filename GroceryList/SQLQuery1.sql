@@ -1,0 +1,1 @@
+﻿UPDATE dbo.Shops SET ItemsSerialized = '' WHERE ItemsSerialized IS NULL;

@@ -1,0 +1,18 @@
+# .NET
+/GroceryList/bin/
+/GroceryList/obj/
+/.vs/
+/*.user
+/*.suo
+
+# Node / Vite
+/GroceryList/node_modules/
+/GroceryList/dist/
+/GroceryList/build/
+/vite-project/node_modules/
+/vite-project/dist/
+/vite-project/build/
+
+# Logs & misc
+*.log
+.DS_Store

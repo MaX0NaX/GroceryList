@@ -1,0 +1,317 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\itin\\Desktop\\Z\u00E1loha GroceryList\\GroceryList\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BD9B1E20-366F-4DC2-B3C8-E9EAF7A643E1}|..\\GroceryList.Data\\GroceryList.Data.csproj|c:\\users\\itin\\desktop\\z\u00E1loha grocerylist\\grocerylist.data\\grocerylistdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD9B1E20-366F-4DC2-B3C8-E9EAF7A643E1}|..\\GroceryList.Data\\GroceryList.Data.csproj|c:\\users\\itin\\desktop\\z\u00E1loha grocerylist\\grocerylist.data\\repositories\\shoprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD9B1E20-366F-4DC2-B3C8-E9EAF7A643E1}|..\\GroceryList.Data\\GroceryList.Data.csproj|c:\\users\\itin\\desktop\\z\u00E1loha grocerylist\\grocerylist.data\\repositories\\reciperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD9B1E20-366F-4DC2-B3C8-E9EAF7A643E1}|..\\GroceryList.Data\\GroceryList.Data.csproj|c:\\users\\itin\\desktop\\z\u00E1loha grocerylist\\grocerylist.data\\repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD9B1E20-366F-4DC2-B3C8-E9EAF7A643E1}|..\\GroceryList.Data\\GroceryList.Data.csproj|c:\\users\\itin\\desktop\\z\u00E1loha grocerylist\\grocerylist.data\\models\\shop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD9B1E20-366F-4DC2-B3C8-E9EAF7A643E1}|..\\GroceryList.Data\\GroceryList.Data.csproj|c:\\users\\itin\\desktop\\z\u00E1loha grocerylist\\grocerylist.data\\models\\recipe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD9B1E20-366F-4DC2-B3C8-E9EAF7A643E1}|..\\GroceryList.Data\\GroceryList.Data.csproj|c:\\users\\itin\\desktop\\z\u00E1loha grocerylist\\grocerylist.data\\interfaces\\ishoprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD9B1E20-366F-4DC2-B3C8-E9EAF7A643E1}|..\\GroceryList.Data\\GroceryList.Data.csproj|c:\\users\\itin\\desktop\\z\u00E1loha grocerylist\\grocerylist.data\\interfaces\\ireciperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD9B1E20-366F-4DC2-B3C8-E9EAF7A643E1}|..\\GroceryList.Data\\GroceryList.Data.csproj|c:\\users\\itin\\desktop\\z\u00E1loha grocerylist\\grocerylist.data\\interfaces\\ibaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04918F2E-4DCF-4731-AC21-54A47FD1C69C}|GroceryList.Api.csproj|c:\\users\\itin\\desktop\\z\u00E1loha grocerylist\\grocerylist\\automapperconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04918F2E-4DCF-4731-AC21-54A47FD1C69C}|GroceryList.Api.csproj|solutionrelative:automapperconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04918F2E-4DCF-4731-AC21-54A47FD1C69C}|GroceryList.Api.csproj|c:\\users\\itin\\desktop\\z\u00E1loha grocerylist\\grocerylist\\models\\recipedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04918F2E-4DCF-4731-AC21-54A47FD1C69C}|GroceryList.Api.csproj|solutionrelative:models\\recipedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04918F2E-4DCF-4731-AC21-54A47FD1C69C}|GroceryList.Api.csproj|c:\\users\\itin\\desktop\\z\u00E1loha grocerylist\\grocerylist\\managers\\shopmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04918F2E-4DCF-4731-AC21-54A47FD1C69C}|GroceryList.Api.csproj|solutionrelative:managers\\shopmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04918F2E-4DCF-4731-AC21-54A47FD1C69C}|GroceryList.Api.csproj|c:\\users\\itin\\desktop\\z\u00E1loha grocerylist\\grocerylist\\managers\\recipemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04918F2E-4DCF-4731-AC21-54A47FD1C69C}|GroceryList.Api.csproj|solutionrelative:managers\\recipemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04918F2E-4DCF-4731-AC21-54A47FD1C69C}|GroceryList.Api.csproj|c:\\users\\itin\\desktop\\z\u00E1loha grocerylist\\grocerylist\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04918F2E-4DCF-4731-AC21-54A47FD1C69C}|GroceryList.Api.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD9B1E20-366F-4DC2-B3C8-E9EAF7A643E1}|..\\GroceryList.Data\\GroceryList.Data.csproj|c:\\users\\itin\\desktop\\z\u00E1loha grocerylist\\grocerylist.data\\migrations\\20251017011429_addispublictorecipes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/GroceryListDb/True/SqlTable/dbo.AspNetUsers.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/GroceryListDb/True/SqlTable/dbo.Recipes.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04918F2E-4DCF-4731-AC21-54A47FD1C69C}|GroceryList.Api.csproj|c:\\users\\itin\\desktop\\z\u00E1loha grocerylist\\grocerylist\\sqlquery2.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|",
+      "RelativeMoniker": "D:0:0:{04918F2E-4DCF-4731-AC21-54A47FD1C69C}|GroceryList.Api.csproj|solutionrelative:sqlquery2.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04918F2E-4DCF-4731-AC21-54A47FD1C69C}|GroceryList.Api.csproj|c:\\users\\itin\\desktop\\z\u00E1loha grocerylist\\grocerylist\\sqlquery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|",
+      "RelativeMoniker": "D:0:0:{04918F2E-4DCF-4731-AC21-54A47FD1C69C}|GroceryList.Api.csproj|solutionrelative:sqlquery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IShopRepository.cs",
+              "DocumentMoniker": "C:\\Users\\itin\\Desktop\\Z\u00E1loha GroceryList\\GroceryList.Data\\Interfaces\\IShopRepository.cs",
+              "RelativeDocumentMoniker": "..\\GroceryList.Data\\Interfaces\\IShopRepository.cs",
+              "ToolTip": "C:\\Users\\itin\\Desktop\\Z\u00E1loha GroceryList\\GroceryList.Data\\Interfaces\\IShopRepository.cs",
+              "RelativeToolTip": "..\\GroceryList.Data\\Interfaces\\IShopRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T01:05:54.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Recipe.cs",
+              "DocumentMoniker": "C:\\Users\\itin\\Desktop\\Z\u00E1loha GroceryList\\GroceryList.Data\\Models\\Recipe.cs",
+              "RelativeDocumentMoniker": "..\\GroceryList.Data\\Models\\Recipe.cs",
+              "ToolTip": "C:\\Users\\itin\\Desktop\\Z\u00E1loha GroceryList\\GroceryList.Data\\Models\\Recipe.cs",
+              "RelativeToolTip": "..\\GroceryList.Data\\Models\\Recipe.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA5wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T01:09:24.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Shop.cs",
+              "DocumentMoniker": "C:\\Users\\itin\\Desktop\\Z\u00E1loha GroceryList\\GroceryList.Data\\Models\\Shop.cs",
+              "RelativeDocumentMoniker": "..\\GroceryList.Data\\Models\\Shop.cs",
+              "ToolTip": "C:\\Users\\itin\\Desktop\\Z\u00E1loha GroceryList\\GroceryList.Data\\Models\\Shop.cs",
+              "RelativeToolTip": "..\\GroceryList.Data\\Models\\Shop.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T23:36:43.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BaseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\itin\\Desktop\\Z\u00E1loha GroceryList\\GroceryList.Data\\Repositories\\BaseRepository.cs",
+              "RelativeDocumentMoniker": "..\\GroceryList.Data\\Repositories\\BaseRepository.cs",
+              "ToolTip": "C:\\Users\\itin\\Desktop\\Z\u00E1loha GroceryList\\GroceryList.Data\\Repositories\\BaseRepository.cs",
+              "RelativeToolTip": "..\\GroceryList.Data\\Repositories\\BaseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T00:36:11.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RecipeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\itin\\Desktop\\Z\u00E1loha GroceryList\\GroceryList.Data\\Repositories\\RecipeRepository.cs",
+              "RelativeDocumentMoniker": "..\\GroceryList.Data\\Repositories\\RecipeRepository.cs",
+              "ToolTip": "C:\\Users\\itin\\Desktop\\Z\u00E1loha GroceryList\\GroceryList.Data\\Repositories\\RecipeRepository.cs",
+              "RelativeToolTip": "..\\GroceryList.Data\\Repositories\\RecipeRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T00:32:39.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ShopRepository.cs",
+              "DocumentMoniker": "C:\\Users\\itin\\Desktop\\Z\u00E1loha GroceryList\\GroceryList.Data\\Repositories\\ShopRepository.cs",
+              "RelativeDocumentMoniker": "..\\GroceryList.Data\\Repositories\\ShopRepository.cs",
+              "ToolTip": "C:\\Users\\itin\\Desktop\\Z\u00E1loha GroceryList\\GroceryList.Data\\Repositories\\ShopRepository.cs",
+              "RelativeToolTip": "..\\GroceryList.Data\\Repositories\\ShopRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T01:01:59.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GroceryListDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\itin\\Desktop\\Z\u00E1loha GroceryList\\GroceryList.Data\\GroceryListDbContext.cs",
+              "RelativeDocumentMoniker": "..\\GroceryList.Data\\GroceryListDbContext.cs",
+              "ToolTip": "C:\\Users\\itin\\Desktop\\Z\u00E1loha GroceryList\\GroceryList.Data\\GroceryListDbContext.cs",
+              "RelativeToolTip": "..\\GroceryList.Data\\GroceryListDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T00:42:01.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IRecipeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\itin\\Desktop\\Z\u00E1loha GroceryList\\GroceryList.Data\\Interfaces\\IRecipeRepository.cs",
+              "RelativeDocumentMoniker": "..\\GroceryList.Data\\Interfaces\\IRecipeRepository.cs",
+              "ToolTip": "C:\\Users\\itin\\Desktop\\Z\u00E1loha GroceryList\\GroceryList.Data\\Interfaces\\IRecipeRepository.cs",
+              "RelativeToolTip": "..\\GroceryList.Data\\Interfaces\\IRecipeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T00:31:52.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IBaseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\itin\\Desktop\\Z\u00E1loha GroceryList\\GroceryList.Data\\Interfaces\\IBaseRepository.cs",
+              "RelativeDocumentMoniker": "..\\GroceryList.Data\\Interfaces\\IBaseRepository.cs",
+              "ToolTip": "C:\\Users\\itin\\Desktop\\Z\u00E1loha GroceryList\\GroceryList.Data\\Interfaces\\IBaseRepository.cs",
+              "RelativeToolTip": "..\\GroceryList.Data\\Interfaces\\IBaseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T02:04:24.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AutomapperConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\itin\\Desktop\\Z\u00E1loha GroceryList\\GroceryList\\AutomapperConfiguration.cs",
+              "RelativeDocumentMoniker": "AutomapperConfiguration.cs",
+              "ToolTip": "C:\\Users\\itin\\Desktop\\Z\u00E1loha GroceryList\\GroceryList\\AutomapperConfiguration.cs",
+              "RelativeToolTip": "AutomapperConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T01:09:57.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RecipeDto.cs",
+              "DocumentMoniker": "C:\\Users\\itin\\Desktop\\Z\u00E1loha GroceryList\\GroceryList\\Models\\RecipeDto.cs",
+              "RelativeDocumentMoniker": "Models\\RecipeDto.cs",
+              "ToolTip": "C:\\Users\\itin\\Desktop\\Z\u00E1loha GroceryList\\GroceryList\\Models\\RecipeDto.cs",
+              "RelativeToolTip": "Models\\RecipeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T01:09:42.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ShopManager.cs",
+              "DocumentMoniker": "C:\\Users\\itin\\Desktop\\Z\u00E1loha GroceryList\\GroceryList\\Managers\\ShopManager.cs",
+              "RelativeDocumentMoniker": "Managers\\ShopManager.cs",
+              "ToolTip": "C:\\Users\\itin\\Desktop\\Z\u00E1loha GroceryList\\GroceryList\\Managers\\ShopManager.cs",
+              "RelativeToolTip": "Managers\\ShopManager.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAswEAAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T01:00:25.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RecipeManager.cs",
+              "DocumentMoniker": "C:\\Users\\itin\\Desktop\\Z\u00E1loha GroceryList\\GroceryList\\Managers\\RecipeManager.cs",
+              "RelativeDocumentMoniker": "Managers\\RecipeManager.cs",
+              "ToolTip": "C:\\Users\\itin\\Desktop\\Z\u00E1loha GroceryList\\GroceryList\\Managers\\RecipeManager.cs",
+              "RelativeToolTip": "Managers\\RecipeManager.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAADwv0cAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T01:01:05.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\itin\\Desktop\\Z\u00E1loha GroceryList\\GroceryList\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\itin\\Desktop\\Z\u00E1loha GroceryList\\GroceryList\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAAABIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T00:13:08.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SQLQuery2.sql",
+              "DocumentMoniker": "C:\\Users\\itin\\Desktop\\Z\u00E1loha GroceryList\\GroceryList\\SQLQuery2.sql",
+              "RelativeDocumentMoniker": "SQLQuery2.sql",
+              "ToolTip": "C:\\Users\\itin\\Desktop\\Z\u00E1loha GroceryList\\GroceryList\\SQLQuery2.sql",
+              "RelativeToolTip": "SQLQuery2.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-17T02:02:09.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20251017011429_AddIsPublicToRecipes.cs",
+              "DocumentMoniker": "C:\\Users\\itin\\Desktop\\Z\u00E1loha GroceryList\\GroceryList.Data\\Migrations\\20251017011429_AddIsPublicToRecipes.cs",
+              "RelativeDocumentMoniker": "..\\GroceryList.Data\\Migrations\\20251017011429_AddIsPublicToRecipes.cs",
+              "ToolTip": "C:\\Users\\itin\\Desktop\\Z\u00E1loha GroceryList\\GroceryList.Data\\Migrations\\20251017011429_AddIsPublicToRecipes.cs",
+              "RelativeToolTip": "..\\GroceryList.Data\\Migrations\\20251017011429_AddIsPublicToRecipes.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAqwGEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T01:14:29.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SQLQuery1.sql",
+              "DocumentMoniker": "C:\\Users\\itin\\Desktop\\Z\u00E1loha GroceryList\\GroceryList\\SQLQuery1.sql",
+              "RelativeDocumentMoniker": "SQLQuery1.sql",
+              "ToolTip": "C:\\Users\\itin\\Desktop\\Z\u00E1loha GroceryList\\GroceryList\\SQLQuery1.sql",
+              "RelativeToolTip": "SQLQuery1.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-17T00:46:51.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "dbo.Recipes.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/GroceryListDb/True/SqlTable/dbo.Recipes.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/GroceryListDb/True/SqlTable/dbo.Recipes.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-17T00:05:31.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "dbo.AspNetUsers.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/GroceryListDb/True/SqlTable/dbo.AspNetUsers.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/GroceryListDb/True/SqlTable/dbo.AspNetUsers.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-17T00:04:39.076Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

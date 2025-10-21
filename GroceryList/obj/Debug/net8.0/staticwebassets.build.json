@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "LLCAN/Z0YbvPOxpFUa6DEE+IPjnI6nLV3jBn0+/6xZo=",
+  "Source": "GroceryList.Api",
+  "BasePath": "_content/GroceryList.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
