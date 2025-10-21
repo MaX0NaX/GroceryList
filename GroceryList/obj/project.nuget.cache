@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "hWDYlMPabhQ=",
+  "dgSpecHash": "OcLxiHAvcjA=",
   "success": true,
-  "projectFilePath": "C:\\Users\\itin\\Desktop\\Záloha GroceryList\\GroceryList\\GroceryList.Api.csproj",
+  "projectFilePath": "D:\\GroceryList\\GroceryList\\GroceryList.Api.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\itin\\.nuget\\packages\\automapper\\12.0.1\\automapper.12.0.1.nupkg.sha512",
     "C:\\Users\\itin\\.nuget\\packages\\automapper.extensions.microsoft.dependencyinjection\\12.0.1\\automapper.extensions.microsoft.dependencyinjection.12.0.1.nupkg.sha512",

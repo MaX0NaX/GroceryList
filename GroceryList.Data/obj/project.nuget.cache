@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "97+TBbWd3K0=",
+  "dgSpecHash": "GgSLAqLibuQ=",
   "success": true,
-  "projectFilePath": "C:\\Users\\itin\\Desktop\\Záloha GroceryList\\GroceryList.Data\\GroceryList.Data.csproj",
+  "projectFilePath": "D:\\GroceryList\\GroceryList.Data\\GroceryList.Data.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\itin\\.nuget\\packages\\azure.core\\1.35.0\\azure.core.1.35.0.nupkg.sha512",
     "C:\\Users\\itin\\.nuget\\packages\\azure.identity\\1.10.3\\azure.identity.1.10.3.nupkg.sha512",

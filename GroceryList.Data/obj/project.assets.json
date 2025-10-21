@@ -4476,11 +4476,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\itin\\Desktop\\Záloha GroceryList\\GroceryList.Data\\GroceryList.Data.csproj",
+      "projectUniqueName": "D:\\GroceryList\\GroceryList.Data\\GroceryList.Data.csproj",
       "projectName": "GroceryList.Data",
-      "projectPath": "C:\\Users\\itin\\Desktop\\Záloha GroceryList\\GroceryList.Data\\GroceryList.Data.csproj",
+      "projectPath": "D:\\GroceryList\\GroceryList.Data\\GroceryList.Data.csproj",
       "packagesPath": "C:\\Users\\itin\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\itin\\Desktop\\Záloha GroceryList\\GroceryList.Data\\obj\\",
+      "outputPath": "D:\\GroceryList\\GroceryList.Data\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

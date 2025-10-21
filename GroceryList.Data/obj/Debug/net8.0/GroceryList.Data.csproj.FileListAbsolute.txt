@@ -26,3 +26,18 @@ C:\Users\itin\Desktop\Záloha GroceryList\GroceryList.Data\obj\Debug\net8.0\refi
 C:\Users\itin\Desktop\Záloha GroceryList\GroceryList.Data\obj\Debug\net8.0\GroceryList.Data.pdb
 C:\Users\itin\Desktop\Záloha GroceryList\GroceryList.Data\obj\Debug\net8.0\GroceryList.Data.genruntimeconfig.cache
 C:\Users\itin\Desktop\Záloha GroceryList\GroceryList.Data\obj\Debug\net8.0\ref\GroceryList.Data.dll
+D:\GroceryList\GroceryList.Data\bin\Debug\net8.0\GroceryList.Data.deps.json
+D:\GroceryList\GroceryList.Data\bin\Debug\net8.0\GroceryList.Data.runtimeconfig.json
+D:\GroceryList\GroceryList.Data\bin\Debug\net8.0\GroceryList.Data.dll
+D:\GroceryList\GroceryList.Data\bin\Debug\net8.0\GroceryList.Data.pdb
+D:\GroceryList\GroceryList.Data\obj\Debug\net8.0\GroceryList.Data.csproj.AssemblyReference.cache
+D:\GroceryList\GroceryList.Data\obj\Debug\net8.0\GroceryList.Data.GeneratedMSBuildEditorConfig.editorconfig
+D:\GroceryList\GroceryList.Data\obj\Debug\net8.0\GroceryList.Data.AssemblyInfoInputs.cache
+D:\GroceryList\GroceryList.Data\obj\Debug\net8.0\GroceryList.Data.AssemblyInfo.cs
+D:\GroceryList\GroceryList.Data\obj\Debug\net8.0\GroceryList.Data.csproj.CoreCompileInputs.cache
+D:\GroceryList\GroceryList.Data\obj\Debug\net8.0\GroceryList.Data.sourcelink.json
+D:\GroceryList\GroceryList.Data\obj\Debug\net8.0\GroceryList.Data.dll
+D:\GroceryList\GroceryList.Data\obj\Debug\net8.0\refint\GroceryList.Data.dll
+D:\GroceryList\GroceryList.Data\obj\Debug\net8.0\GroceryList.Data.pdb
+D:\GroceryList\GroceryList.Data\obj\Debug\net8.0\GroceryList.Data.genruntimeconfig.cache
+D:\GroceryList\GroceryList.Data\obj\Debug\net8.0\ref\GroceryList.Data.dll

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GroceryList.Data")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+88954e3caab0e0ab00c7be3316d2690fbe5f4394")]
 [assembly: System.Reflection.AssemblyProductAttribute("GroceryList.Data")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GroceryList.Data")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
